@@ -3,10 +3,10 @@ Esta API tem como objetivo usar outra API (Board Game Atlas)para ir buscar infor
 Para esta implementação fizemos 6 modulos Node:
 
 * [ciborg-Router.js](https://github.com/RBNDRT/PI-1920i-LI51D-G02/wiki/Router)
-* ciborg-server.js
-* ciborg-web-api.js
-* ciborg-service.js
-* ciborg-db.js
-* board-game-data.js
+* [ciborg-server.js](https://github.com/RBNDRT/PI-1920i-LI51D-G02/wiki/Server)
+* [ciborg-web-api.js](https://github.com/RBNDRT/PI-1920i-LI51D-G02/wiki/Web-API)
+* [ciborg-service.js](https://github.com/RBNDRT/PI-1920i-LI51D-G02/wiki/Service)
+* [ciborg-db.js](https://github.com/RBNDRT/PI-1920i-LI51D-G02/wiki/Elastic-Search)
+* [board-game-data.js](https://github.com/RBNDRT/PI-1920i-LI51D-G02/wiki/Game-Board-Data)
 
 
